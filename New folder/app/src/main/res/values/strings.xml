@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">مقامات</string>
+    <string name="site_url">https://sub-maqamat.blogspot.com/</string>
+    <string name="site_domain">sub-maqamat.blogspot.com</string>
+    <string name="nav_web">الموقع</string>
+    <string name="nav_articles">المقالات</string>
+    <string name="nav_bookmarks">المحفوظات</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_forward">تقدم</string>
+    <string name="action_refresh">تحديث</string>
+    <string name="action_home">الرئيسية</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_bookmark">حفظ في المفضلة</string>
+    <string name="action_unbookmark">إزالة من المفضلة</string>
+    <string name="action_open_browser">فتح في المتصفح</string>
+    <string name="action_open_in_site">فتح في الموقع</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_more_options">خيارات إضافية</string>
+    <string name="search_posts_hint">ابحث في المقالات...</string>
+    <string name="all_categories">الكل</string>
+    <string name="offline_title">تعذر الاتصال بالموقع</string>
+    <string name="offline_subtitle">تحقق من اتصال الإنترنت ثم أعد المحاولة.</string>
+    <string name="bookmarks_empty_title">لا توجد محفوظات بعد</string>
+    <string name="bookmarks_empty_subtitle">اضغط على أيقونة الحفظ في أي صفحة أو مقال للرجوع إليه لاحقاً.</string>
+    <string name="articles_empty_title">لا توجد مقالات متاحة حالياً</string>
+    <string name="articles_empty_subtitle">يمكنك تصفح الموقع مباشرة من تبويب الموقع أو إعادة تحديث الخلاصة.</string>
+    <string name="added_to_bookmarks">تم الحفظ في المفضلة</string>
+    <string name="removed_from_bookmarks">تمت الإزالة من المفضلة</string>
+    <string name="cache_cleared">تم مسح ذاكرة التخزين المؤقت</string>
+</resources>

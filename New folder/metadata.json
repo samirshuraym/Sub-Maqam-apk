@@ -1,0 +1,6 @@
+{
+  "name": "مقامات",
+  "description": "تطبيق أندرويد متكامل لتصفح ومتابعة موقع ومقالات sub-maqamat.blogspot.com مع قارئ عربي للمقالات وحفظ المفضلة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
